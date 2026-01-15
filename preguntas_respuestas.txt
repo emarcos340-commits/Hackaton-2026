@@ -1,0 +1,62 @@
+BASE DE DATOS DE PREGUNTAS Y RESPUESTAS - CUSTOMER HEALTH AI
+
+============================================================
+ESCENARIO: VERDE (CLIENTE ESTABLE)
+============================================================
+
+1. PREGUNTA: ¿Cuál es el nivel de servicio actual del cliente?
+   RESPUESTA: El nivel de servicio es del 98.5%, superando el objetivo del 95%.
+
+2. PREGUNTA: ¿Cuál es el NPS del cliente?
+   RESPUESTA: El NPS es de 9.2/10, clasificándolo como cliente promotor.
+
+3. PREGUNTA: ¿Cuántas quejas tiene abiertas el cliente?
+   RESPUESTA: El cliente tiene 0 quejas activas en este momento.
+
+4. PREGUNTA: ¿Cuál es la puntualidad en las entregas?
+   RESPUESTA: La puntualidad es del 99.2%, excelente desempeño.
+
+5. PREGUNTA: ¿Cuál es la recomendación principal?
+   RESPUESTA: Mantener el nivel de servicio actual y realizar seguimiento mensual.
+
+============================================================
+ESCENARIO: AMARILLO (SEÑAL TEMPRANA / ATENCIÓN PREVENTIVA)
+============================================================
+
+1. PREGUNTA: ¿Cuál es el nivel de servicio actual del cliente?
+   RESPUESTA: El nivel de servicio bajó a 92.1%, una disminución del 6.4%.
+
+2. PREGUNTA: ¿Cuál es el NPS del cliente?
+   RESPUESTA: El NPS bajó a 7.5/10. El cliente ahora es neutral, antes era 9.1.
+
+3. PREGUNTA: ¿Cuántas quejas tiene abiertas el cliente?
+   RESPUESTA: El cliente tiene 2 quejas abiertas sin resolver por más de 5 días.
+
+4. PREGUNTA: ¿Qué señales de riesgo se detectaron?
+   RESPUESTA: Incremento en quejas sobre tiempos y palabras negativas como 'lento' y 'esperando'.
+
+5. PREGUNTA: ¿Cuál es la acción más urgente?
+   RESPUESTA: Realizar una llamada preventiva hoy mismo con el gestor de cuenta.
+
+============================================================
+ESCENARIO: ROJO (INTERVENCIÓN URGENTE / RIESGO CRÍTICO)
+============================================================
+
+1. PREGUNTA: ¿Cuál es el nivel de servicio actual del cliente?
+   RESPUESTA: El nivel de servicio cayó a 84.3%, una disminución crítica del 14.2%.
+
+2. PREGUNTA: ¿Cuál es el NPS del cliente?
+   RESPUESTA: El NPS es de 4.1/10. El cliente es DETRACTOR, era 8.5 hace 3 meses.
+
+3. PREGUNTA: ¿Ha manifestado intención de cancelar?
+   RESPUESTA: Sí, solicitó información sobre penalizaciones por terminación anticipada.
+
+4. PREGUNTA: ¿Cuál es la probabilidad de cancelación?
+   RESPUESTA: La probabilidad de cancelación sin intervención es del 85%.
+
+5. PREGUNTA: ¿Qué acción se requiere inmediatamente?
+   RESPUESTA: Escalamiento ejecutivo inmediato. Director/Gerencia debe contactar hoy mismo.
+
+============================================================
+GENERADO POR CUSTOMER HEALTH AI - 2026
+============================================================
