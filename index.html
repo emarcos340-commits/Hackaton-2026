@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Health AI | Traxion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span>Customer Health AI</span>
+      </div>
+      <div class="nav-links">
+        <a href="#problema">Problema</a>
+        <a href="#solucion">Solución</a>
+        <a href="#demo">Demo</a>
+        <a href="#impacto">Impacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="badge">● Hackathon Traxion 2025</span>
+        <h1>
+          Detección Inteligente de<br>
+          <span class="gradient">Clientes en Riesgo</span>
+        </h1>
+        <p class="hero-desc">
+          Sistema preventivo basado en reglas inteligentes que identifica señales tempranas de riesgo,
+          transformando métricas aisladas en acciones concretas.
+
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-num">-40%</div>
+            <div class="stat-label">Cancelaciones</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">+2.5</div>
+            <div class="stat-label">Puntos NPS</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">72h</div>
+            <div class="stat-label">Tiempo de Respuesta</div>
+          </div>
+        </div>
+
+        <a href="#demo" class="cta-btn">Ver Demo Interactiva →</a>
+      </div>
+
+      <div class="hero-cards">
+        <div class="float-card card-1">
+          <span class="card-status green">✓ Cliente Estable</span>
+          <div class="card-metric">NPS: 9.2</div>
+        </div>
+        <div class="float-card card-2">
+          <span class="card-status yellow">⚠ Atención Requerida</span>
+          <div class="card-metric">NPS: 7.1</div>
+        </div>
+        <div class="float-card card-3">
+          <span class="card-status red">! Riesgo Crítico</span>
+          <div class="card-metric">NPS: 3.8</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section id="problema" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">El Desafío</span>
+        <h2>El Problema Actual</h2>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon">📊</div>
+          <h3>Métricas Fragmentadas</h3>
+          <p>NPS, quejas y puntualidad se analizan por separado sin visión holística</p>
+        </div>
+        <div class="card">
+          <div class="icon">⏰</div>
+          <h3>Reacción Tardía</h3>
+          <p>Se actúa cuando el cliente ya manifestó su inconformidad</p>
+        </div>
+        <div class="card">
+          <div class="icon">❌</div>
+          <h3>Pérdida de Retención</h3>
+          <p>Oportunidades preventivas se pierden por falta de alertas</p>
+        </div>
+      </div>
+
+      <div class="highlight-stat">
+        <div class="big-number">85%</div>
+        <p>de las cancelaciones tienen señales previas no detectadas</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUCIÓN -->
+  <section id="solucion" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Nuestra Propuesta</span>
+        <h2>Sistema Predictivo Inteligente</h2>
+      </div>
+
+      <div class="features">
+        <div class="feature">
+          <div class="feature-num">01</div>
+          <div class="feature-content">
+            <h3>Análisis Multivariable</h3>
+            <p>Integración de métricas operativas y experiencia en un score único de salud del cliente</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-num">02</div>
+          <div class="feature-content">
+            <h3>Clasificación por Riesgo</h3>
+            <p>Sistema de semáforo visual que traduce datos complejos en estados accionables</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-num">03</div>
+          <div class="feature-content">
+            <h3>Agente Traxion Proactivo</h3>
+            <p>El sistema ahora actúa como un agente que analiza métricas en tiempo real y sugiere acciones preventivas
+              concretas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO -->
+  <section id="demo" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Experiencia en Vivo</span>
+        <h2>Demo Interactiva del Sistema</h2>
+        <p>Simula diferentes escenarios y observa cómo el sistema analiza y responde</p>
+      </div>
+
+      <div class="demo-grid">
+        <!-- Panel Control -->
+        <div class="panel-control">
+          <h3>Selecciona un Escenario</h3>
+
+          <div class="btn-group">
+            <button class="btn-scenario btn-green" id="btn-verde">
+              <span class="btn-icon">✓</span>
+              <div>
+                <div class="btn-title">Cliente Estable</div>
+                <div class="btn-subtitle">Métricas óptimas</div>
+              </div>
+            </button>
+
+            <button class="btn-scenario btn-yellow" id="btn-amarillo">
+              <span class="btn-icon">⚠</span>
+              <div>
+                <div class="btn-title">Atención Preventiva</div>
+                <div class="btn-subtitle">Señales tempranas</div>
+              </div>
+            </button>
+
+            <button class="btn-scenario btn-red" id="btn-rojo">
+              <span class="btn-icon">!</span>
+              <div>
+                <div class="btn-title">Riesgo Crítico</div>
+                <div class="btn-subtitle">Intervención urgente</div>
+              </div>
+            </button>
+          </div>
+
+          <!-- Semáforo -->
+          <div class="semaforo-box">
+            <p class="semaforo-label">Estado Actual</p>
+            <div class="semaforo">
+              <div class="luz verde" id="luz-verde"></div>
+              <div class="luz amarilla" id="luz-amarilla"></div>
+              <div class="luz roja" id="luz-roja"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel IA -->
+        <div class="panel-ia" id="panel-ia">
+          <div class="ia-header">
+            <div class="ia-avatar">🤖</div>
+            <div class="ia-info">
+              <h4>Agente Traxion</h4>
+              <span class="status">● Agente Consciente</span>
+            </div>
+          </div>
+
+          <div class="ia-body" id="chat-body">
+            <!-- El Agente Traxion se inicializará dinámicamente -->
+          </div>
+
+          <!-- Chat Footer con Input -->
+          <div class="ia-footer">
+            <input type="text" id="chat-input" placeholder="Pregunta sobre riesgo, métricas o acciones preventivas…"
+              autocomplete="off">
+            <button id="btn-send">
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACTO -->
+  <section id="impacto" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Resultados Esperados</span>
+        <h2>Impacto en el Negocio</h2>
+      </div>
+
+      <div class="grid-4">
+        <div class="impact-card">
+          <div class="impact-icon">📈</div>
+          <h3>Reducción de Churn</h3>
+          <div class="impact-num">-35%</div>
+          <p>Cancelaciones evitadas</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">⭐</div>
+          <h3>Mejora de NPS</h3>
+          <div class="impact-num">+2.8</div>
+          <p>Puntos de incremento</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">⚡</div>
+          <h3>Tiempo de Respuesta</h3>
+          <div class="impact-num">72h</div>
+          <p>Reducción en reacción</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">💰</div>
+          <h3>ROI Estimado</h3>
+          <div class="impact-num">340%</div>
+          <p>Retorno primer año</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <div class="logo">
+            <span class="logo-icon">⚡</span>
+            <span>Customer Health AI</span>
+          </div>
+          <p>Detección predictiva de clientes en riesgo</p>
+        </div>
+        <div class="footer-info">
+          <div>
+            <h4>Proyecto</h4>
+            <p>Hackathon Traxion 2025</p>
+          </div>
+          <div>
+            <h4>Tecnología</h4>
+            <p>Agente basado en reglas</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Fundación Traxion · Prototipo</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
